@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "home",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ],
+    "installationFree": true,
+    "routerMap": "$profile:router_map"
+  }
+}
