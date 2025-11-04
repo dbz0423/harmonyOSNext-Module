@@ -6,6 +6,6 @@
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
-    "basic": "file:../../common/basic"
+    "@dbz0423/basic": "file:../../common/basic"
   }
 }

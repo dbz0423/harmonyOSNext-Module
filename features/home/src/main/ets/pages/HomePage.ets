@@ -1,4 +1,4 @@
-import { RouterMap, RouterModule } from 'basic';
+import { RouterMap, RouterModule } from '@dbz0423/basic';
 import { CourseCard } from '../components/CourseCard';
 import { CourseDetailParams, CourseInfo } from '../types/Index';
 import { HomePageVM } from '../viewModels/HomePageVM';

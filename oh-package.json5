@@ -1,6 +1,6 @@
 {
   "modelVersion": "6.0.0",
-  "description": "Please describe the basic information.",
+  "description": "这是一个多模块harmonOS项目",
   "dependencies": {
   },
   "devDependencies": {

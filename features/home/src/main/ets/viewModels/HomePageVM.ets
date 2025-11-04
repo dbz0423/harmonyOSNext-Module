@@ -1,4 +1,4 @@
-import { Logger } from 'basic';
+import { Logger } from '@dbz0423/basic';
 import { CourseInfo } from '../types/Index';
 
 @ObservedV2

@@ -1,7 +1,7 @@
 {
   "name": "@dbz0423/basic",
-  "version": "1.0.0",
-  "description": "Please describe the basic information.",
+  "version": "1.0.1",
+  "description": "这是Basic基础模块",
   "main": "Index.ets",
   "author": "dbz0423",
   "license": "Apache-2.0",

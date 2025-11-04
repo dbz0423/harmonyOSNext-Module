@@ -1,4 +1,4 @@
-import { Logger, RouterMap, RouterModule } from 'basic';
+import { Logger, RouterMap, RouterModule } from '@dbz0423/basic';
 import { CourseDetailParams } from '../types/Index';
 
 @Builder

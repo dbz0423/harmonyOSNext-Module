@@ -6,7 +6,7 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "basic": "file:../common/basic",
+    "@dbz0423/basic": "file:../common/basic",
     "home": "file:../features/home",
     "course": "file:../features/course",
     "learn": "file:../features/learn",
