@@ -1,9 +1,10 @@
 {
-  "name": "basic",
+  "name": "@dbz0423/basic",
   "version": "1.0.0",
   "description": "Please describe the basic information.",
   "main": "Index.ets",
-  "author": "",
+  "author": "dbz0423",
   "license": "Apache-2.0",
+  "repository": "https://github.com/dbz0423/harmonyOSNext-Module",
   "dependencies": {}
 }
